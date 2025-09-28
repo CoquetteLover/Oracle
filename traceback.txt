@@ -1,0 +1,32 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+After loading the script.
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mauricescott/Documents/GitHub/Fantasy/fant/Oracle/game/saves/navigation.json.new' -> '/Users/mauricescott/Documents/GitHub/Fantasy/fant/Oracle/game/saves/navigation.json'
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "renpy/bootstrap.py", line 376, in bootstrap
+    renpy.main.main()
+    ~~~~~~~~~~~~~~~^^
+  File "renpy/main.py", line 496, in main
+    if renpy.parser.report_parse_errors():
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^ 
+  File "renpy/parser.py", line 1794, in report_parse_errors
+    renpy.display.error.report_parse_errors(screen_parse_errors, error_fn)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/display/error.py", line 166, in report_parse_errors
+    error_dump()
+    ~~~~~~~~~~^^
+  File "renpy/display/error.py", line 80, in error_dump
+    renpy.dump.dump(True)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "renpy/dump.py", line 253, in dump
+    os.rename(new, filename)
+    ~~~~~~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mauricescott/Documents/GitHub/Fantasy/fant/Oracle/game/saves/navigation.json.new' -> '/Users/mauricescott/Documents/GitHub/Fantasy/fant/Oracle/game/saves/navigation.json'
+
+macOS-15.1.1-arm64-arm-64bit arm64
+Ren'Py 8.4.1.25072401
+Fantasy 1.0
+Sun Sep 28 14:19:27 2025
